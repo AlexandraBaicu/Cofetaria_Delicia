@@ -1,0 +1,245 @@
+.survey-section {
+    padding: 2rem 0;
+}
+
+.live-stats-panel {
+    background: var(--bg-card);
+    border-radius: 20px;
+    padding: 2rem 2.5rem;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-color);
+    margin-bottom: 4rem;
+    text-align: left;
+}
+
+.stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.stat-header h3 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.stat-header h3 i {
+    color: var(--accent-gold);
+}
+
+.submissions-count {
+    background: rgba(212, 175, 55, 0.12);
+    color: #9E7B15;
+    padding: 0.3rem 0.85rem;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.stats-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.stat-bar-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.bar-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.bar-labels strong {
+    color: var(--primary-color);
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background: #E5E7EB;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 50px;
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gold-fill { background: var(--accent-gold); }
+.raspberry-fill { background: var(--accent-raspberry); }
+
+.forms-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-bottom: 4rem;
+    text-align: left;
+}
+
+.form-box {
+    background: var(--bg-card);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+}
+
+.form-box h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.form-box h3 i {
+    color: var(--accent-gold);
+}
+
+.form-subtitle {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.radio-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.radio-options label {
+    font-weight: 400 !important;
+    color: var(--text-secondary) !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* Live reviews rendering */
+.live-reviews-list {
+    text-align: left;
+    border-top: 1px solid var(--border-color);
+    padding-top: 3rem;
+}
+
+.live-reviews-list > h3 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.review-card {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.review-author {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.author-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--accent-gold);
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.review-author div {
+    display: flex;
+    flex-direction: column;
+}
+
+.review-author strong {
+    font-size: 0.95rem;
+    color: var(--primary-color);
+}
+
+.review-author span {
+    font-size: 0.75rem;
+    color: #10B981;
+    font-weight: 600;
+}
+
+.review-date {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.review-text {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.review-stars {
+    color: #F59E0B;
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 1024px) {
+    .forms-container, .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+}

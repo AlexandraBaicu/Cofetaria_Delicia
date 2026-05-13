@@ -1,0 +1,257 @@
+.campaign-section {
+    padding: 2rem 0;
+}
+
+.campaign-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    text-align: left;
+}
+
+.campaign-info-box {
+    background: var(--bg-card);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+}
+
+.campaign-info-box h3 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.campaign-info-box p {
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.audio-wrapper {
+    background: rgba(250, 248, 245, 0.8);
+    margin-bottom: 2.5rem;
+    box-shadow: none;
+    border: 2px dashed rgba(212, 175, 55, 0.4);
+}
+
+.audio-intro {
+    font-size: 0.95rem !important;
+    margin-bottom: 0.75rem !important;
+    color: var(--primary-color) !important;
+    font-weight: 500;
+}
+
+.promo-audio {
+    width: 100%;
+    outline: none;
+    border-radius: 50px;
+}
+
+.target-box h4 {
+    color: var(--accent-raspberry);
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.target-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.target-box ul li {
+    position: relative;
+    padding-left: 1.5rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.target-box ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-gold);
+    font-size: 1.25rem;
+    top: -2px;
+}
+
+.social-showcase h3 {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.social-showcase > p {
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+}
+
+.social-pages-mockups {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.social-mockup {
+    background: var(--bg-card);
+    border-radius: 16px;
+    border: 1px solid #E5E7EB;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.social-mockup-header {
+    padding: 1rem 1.25rem;
+    background: #F9FAFB;
+    border-bottom: 1px solid #E5E7EB;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.page-meta i {
+    font-size: 2.2rem;
+}
+
+.fb-icon { color: #1877F2; }
+.insta-icon { color: #E4405F; }
+
+.page-meta div {
+    display: flex;
+    flex-direction: column;
+}
+
+.page-meta div strong {
+    font-size: 0.95rem;
+    color: #111827;
+}
+
+.page-meta div span {
+    font-size: 0.75rem;
+    color: #6B7280;
+}
+
+.btn-visit {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.4rem 0.85rem;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    transition: var(--transition-fast);
+}
+
+.fb-btn {
+    background: rgba(24, 119, 242, 0.1);
+    color: #1877F2;
+}
+
+.fb-btn:hover {
+    background: #1877F2;
+    color: #fff;
+}
+
+.insta-btn {
+    background: rgba(228, 64, 95, 0.1);
+    color: #E4405F;
+}
+
+.insta-btn:hover {
+    background: #E4405F;
+    color: #fff;
+}
+
+.mockup-content {
+    padding: 1.25rem;
+}
+
+.post-preview {
+    background: #ffffff;
+}
+
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--accent-raspberry);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.post-author strong {
+    font-size: 0.9rem;
+    color: #1F2937;
+    display: block;
+}
+
+.post-author .time {
+    font-size: 0.75rem;
+    color: #9CA3AF;
+}
+
+.post-text {
+    font-size: 0.9rem;
+    color: #374151;
+    margin-bottom: 1rem;
+}
+
+.mockup-img-placeholder {
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+    background-size: cover;
+    background-position: center;
+}
+
+.insta-bio {
+    font-size: 0.85rem;
+    color: #374151;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.insta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+.insta-grid-item {
+    aspect-ratio: 1/1;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+}
+
+@media (max-width: 1024px) {
+    .campaign-layout {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+}
